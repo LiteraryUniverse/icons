@@ -3453,9 +3453,9 @@ packages:
     engines: {node: '>=14.0.0'}
     hasBin: true
 
-  systeminformation@5.27.11:
-    resolution: {integrity: sha512-K3Lto/2m3K2twmKHdgx5B+0in9qhXK4YnoT9rIlgwN/4v7OV5c8IjbeAUkuky/6VzCQC7iKCAqi8rZathCdjHg==}
-    engines: {node: '>=8.0.0'}
+  systeminformation@5.33.19:
+    resolution: {integrity: sha512-Zm7wGeCG7PqfvzegMJIzrxICopWqYCeLATVmvxOOci1isLcNVKgY4Fr0hhYQzvc7cgtK3377jQVChTFAnznOiA==}
+    engines: {node: '>=10.0.0'}
     os: [darwin, linux, win32, freebsd, openbsd, netbsd, sunos, android]
     hasBin: true
 
@@ -4822,7 +4822,7 @@ snapshots:
       '@percy/config': 1.31.4(typescript@5.9.3)
       '@percy/logger': 1.31.4
       '@percy/sdk-utils': 1.31.4(supports-color@8.1.1)
-      systeminformation: 5.27.11
+      systeminformation: 5.33.19
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -4832,7 +4832,7 @@ snapshots:
       '@percy/config': 1.32.8(typescript@5.9.3)
       '@percy/logger': 1.32.8
       '@percy/sdk-utils': 1.32.8(supports-color@8.1.1)
-      systeminformation: 5.27.11
+      systeminformation: 5.33.19
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -7473,7 +7473,7 @@ snapshots:
       picocolors: 1.1.1
       sax: 1.6.1
 
-  systeminformation@5.27.11: {}
+  systeminformation@5.33.19: {}
 
   tapable@2.3.0: {}
 
