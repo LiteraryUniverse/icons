@@ -28,3 +28,31 @@ test('every optimized icon has a path with visible paint', () => {
     assert.ok(hasPaint(parse(data)), `${filename} has no painted paths`)
   }
 })
+
+test('single-color brand marks follow currentColor and carry no ids', () => {
+  const source = path.resolve(__dirname, '../../packages/literary-universe/source')
+  for (const name of ['openai', 'anthropic', 'xai', 'grok', 'ollama']) {
+    const svg = fs.readFileSync(path.join(source, `${name}.svg`), 'utf8')
+    const {data} = optimize(svg, name)
+    assert.match(data, /fill="currentColor"/, `${name} paints with currentColor`)
+    assert.doesNotMatch(data, /#000\b|#000000\b|black/i, `${name} has no fixed black`)
+    assert.doesNotMatch(data, /\bid=|clip-path/, `${name} has no ids to collide`)
+  }
+})
+
+test('colored brand icons keep their brand colors', () => {
+  const source = path.resolve(__dirname, '../../packages/literary-universe/source')
+  const {data} = optimize(fs.readFileSync(path.join(source, 'claude-color.svg'), 'utf8'), 'claude-color')
+  assert.match(data, /#d97757/i)
+})
+
+test('colored brand icons prefix their ids with the icon name', () => {
+  const source = path.resolve(__dirname, '../../packages/literary-universe/source')
+  for (const name of ['gemini-color', 'claude-color', 'copilot-color']) {
+    const {data} = optimize(fs.readFileSync(path.join(source, `${name}.svg`), 'utf8'), name)
+    const ids = [...data.matchAll(/\bid="([^"]+)"/g)].map(match => match[1])
+    assert.ok(ids.length > 0, `${name} has ids`)
+    for (const id of ids) assert.ok(id.startsWith(`${name}-`), `${name} id ${id} is prefixed`)
+    for (const [, ref] of data.matchAll(/url\(#([^)]+)\)/g)) assert.ok(ids.includes(ref), `${name} url(#${ref}) resolves`)
+  }
+})

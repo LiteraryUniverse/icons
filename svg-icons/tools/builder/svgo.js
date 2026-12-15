@@ -7,19 +7,26 @@ const currentColor = process.env.CURRENT_COLOR || true
 // Brand/logo icons keep their own fixed colors instead of tracking `color`.
 // Everything else in this pack is a tintable outline icon.
 const BRAND_ICONS = new Set([
-  'aistudio',
-  'anthropic',
   'azure-color',
   'bing-color',
   'brave-color',
   'claude-color',
-  'claude-mono',
   'claudecode-color',
   'colab-color',
   'copilot-color',
-  'cursor',
   'deepmind-color',
   'gemini-color',
+  'perplexity-color',
+])
+
+// Single-color brand marks drawn in black: they follow `color` so they stay
+// visible on dark themes. Their only clip is the 24x24 frame; it is dropped,
+// so no `id` repeats when several icons share a page.
+const MONO_BRAND_ICONS = new Set([
+  'aistudio',
+  'anthropic',
+  'claude-mono',
+  'cursor',
   'github-color',
   'githubcopilot',
   'grok',
@@ -27,17 +34,31 @@ const BRAND_ICONS = new Set([
   'krea',
   'ollama',
   'openai',
-  'perplexity-color',
   'vercel',
   'windsurf',
   'xai',
 ])
 
-// No currentColor forcing, no id-stripping: brand icons rely on their own
-// fills/gradients, and blindly stripping ids breaks gradient url() refs.
-const brandSvgoOptions = {
+// No currentColor forcing: brand icons rely on their own fills/gradients.
+// Their ids get the icon name as prefix, so two brand icons on one page
+// never resolve each other's gradient or clip `url(#…)` references.
+const brandSvgoOptions = name => ({
   multipass: true,
-  plugins: ['preset-default', 'removeDimensions'],
+  plugins: [
+    'preset-default',
+    'removeDimensions',
+    {name: 'prefixIds', params: {prefix: name, delim: '-'}},
+  ],
+})
+
+const monoBrandSvgoOptions = {
+  multipass: true,
+  plugins: [
+    {name: 'removeAttrs', params: {attrs: ['clip-path']}},
+    'preset-default',
+    'removeDimensions',
+    {name: 'convertColors', params: {currentColor: true}},
+  ],
 }
 
 const svgoOptions = {
@@ -93,7 +114,13 @@ const svgoOptions = {
  * @param {string} [name] icon name, used to look up brand-icon exceptions
  */
 function optimize(source, name) {
-  const options = name && BRAND_ICONS.has(name) ? brandSvgoOptions : svgoOptions
+  const options = !name
+    ? svgoOptions
+    : BRAND_ICONS.has(name)
+      ? brandSvgoOptions(name)
+      : MONO_BRAND_ICONS.has(name)
+        ? monoBrandSvgoOptions
+        : svgoOptions
   // @ts-expect-error - fix until @types/svgo updates to 2.0
   return svgo.optimize(source, options)
 }
