@@ -1,5 +1,16 @@
 # Literary Universe SVG icons
 
+## v0.14.0
+
+- Add 13 monochrome AI lab icons from LobeHub Icons (MIT): cohere, deep-seek,
+  gemini, meta, microsoft, mini-max, mistral, moonshot, nvidia, open-router, qwen, sakana
+  and zai, centered in the 32×32 frame like the Figma brand icons.
+- Optimize black-only brand marks with currentColor (`MONO_BRAND_ICONS`) and
+  drop their frame-only clip paths, so their ids cannot collide on a page.
+  Only the colored brand icons keep fixed colors.
+- Prefix the ids of colored brand icons with the icon name, so gradients and
+  clips no longer collide when several of them render on one page.
+
 ## v0.13.0
 
 - Preserve explicit path colors as currentColor during optimization, fixing

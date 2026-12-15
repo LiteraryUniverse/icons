@@ -471,6 +471,12 @@ Object.defineProperty(exports, "CloudUpload", {
     return _CloudUpload.CloudUpload;
   }
 });
+Object.defineProperty(exports, "Cohere", {
+  enumerable: true,
+  get: function get() {
+    return _Cohere.Cohere;
+  }
+});
 Object.defineProperty(exports, "ColabColor", {
   enumerable: true,
   get: function get() {
@@ -613,6 +619,12 @@ Object.defineProperty(exports, "Dashboard", {
   enumerable: true,
   get: function get() {
     return _Dashboard.Dashboard;
+  }
+});
+Object.defineProperty(exports, "DeepSeek", {
+  enumerable: true,
+  get: function get() {
+    return _DeepSeek.DeepSeek;
   }
 });
 Object.defineProperty(exports, "DeepmindColor", {
@@ -943,6 +955,12 @@ Object.defineProperty(exports, "Gab", {
   enumerable: true,
   get: function get() {
     return _Gab.Gab;
+  }
+});
+Object.defineProperty(exports, "Gemini", {
+  enumerable: true,
+  get: function get() {
+    return _Gemini.Gemini;
   }
 });
 Object.defineProperty(exports, "GeminiColor", {
@@ -1377,10 +1395,22 @@ Object.defineProperty(exports, "Member", {
     return _Member.Member;
   }
 });
+Object.defineProperty(exports, "Meta", {
+  enumerable: true,
+  get: function get() {
+    return _Meta.Meta;
+  }
+});
 Object.defineProperty(exports, "Meteor", {
   enumerable: true,
   get: function get() {
     return _Meteor.Meteor;
+  }
+});
+Object.defineProperty(exports, "Microsoft", {
+  enumerable: true,
+  get: function get() {
+    return _Microsoft.Microsoft;
   }
 });
 Object.defineProperty(exports, "Milestone", {
@@ -1399,6 +1429,18 @@ Object.defineProperty(exports, "Minecart", {
   enumerable: true,
   get: function get() {
     return _Minecart.Minecart;
+  }
+});
+Object.defineProperty(exports, "MiniMax", {
+  enumerable: true,
+  get: function get() {
+    return _MiniMax.MiniMax;
+  }
+});
+Object.defineProperty(exports, "Mistral", {
+  enumerable: true,
+  get: function get() {
+    return _Mistral.Mistral;
   }
 });
 Object.defineProperty(exports, "MobileMenu", {
@@ -1429,6 +1471,12 @@ Object.defineProperty(exports, "MoneyFancy", {
   enumerable: true,
   get: function get() {
     return _MoneyFancy.MoneyFancy;
+  }
+});
+Object.defineProperty(exports, "Moonshot", {
+  enumerable: true,
+  get: function get() {
+    return _Moonshot.Moonshot;
   }
 });
 Object.defineProperty(exports, "Mountain", {
@@ -1479,10 +1527,22 @@ Object.defineProperty(exports, "Nusameta", {
     return _Nusameta.Nusameta;
   }
 });
+Object.defineProperty(exports, "Nvidia", {
+  enumerable: true,
+  get: function get() {
+    return _Nvidia.Nvidia;
+  }
+});
 Object.defineProperty(exports, "Ollama", {
   enumerable: true,
   get: function get() {
     return _Ollama.Ollama;
+  }
+});
+Object.defineProperty(exports, "OpenRouter", {
+  enumerable: true,
+  get: function get() {
+    return _OpenRouter.OpenRouter;
   }
 });
 Object.defineProperty(exports, "Openai", {
@@ -1665,6 +1725,12 @@ Object.defineProperty(exports, "Quote", {
     return _Quote.Quote;
   }
 });
+Object.defineProperty(exports, "Qwen", {
+  enumerable: true,
+  get: function get() {
+    return _Qwen.Qwen;
+  }
+});
 Object.defineProperty(exports, "ReadNow", {
   enumerable: true,
   get: function get() {
@@ -1735,6 +1801,12 @@ Object.defineProperty(exports, "Rumble", {
   enumerable: true,
   get: function get() {
     return _Rumble.Rumble;
+  }
+});
+Object.defineProperty(exports, "Sakana", {
+  enumerable: true,
+  get: function get() {
+    return _Sakana.Sakana;
   }
 });
 Object.defineProperty(exports, "Save", {
@@ -2343,6 +2415,12 @@ Object.defineProperty(exports, "Youtube", {
     return _Youtube.Youtube;
   }
 });
+Object.defineProperty(exports, "Zai", {
+  enumerable: true,
+  get: function get() {
+    return _Zai.Zai;
+  }
+});
 var _AboutUs = require("./AboutUs");
 var _Accessibility = require("./Accessibility");
 var _AccountSettings = require("./AccountSettings");
@@ -2421,6 +2499,7 @@ var _ClaudeMono = require("./ClaudeMono");
 var _ClaudecodeColor = require("./ClaudecodeColor");
 var _Clock = require("./Clock");
 var _CloudUpload = require("./CloudUpload");
+var _Cohere = require("./Cohere");
 var _ColabColor = require("./ColabColor");
 var _Collaborators = require("./Collaborators");
 var _Comment = require("./Comment");
@@ -2445,6 +2524,7 @@ var _Critic = require("./Critic");
 var _Curicullum = require("./Curicullum");
 var _Cursor = require("./Cursor");
 var _Dashboard = require("./Dashboard");
+var _DeepSeek = require("./DeepSeek");
 var _DeepmindColor = require("./DeepmindColor");
 var _Details = require("./Details");
 var _DeviantArt = require("./DeviantArt");
@@ -2500,6 +2580,7 @@ var _Forum = require("./Forum");
 var _Fullscreen = require("./Fullscreen");
 var _FullscreenExit = require("./FullscreenExit");
 var _Gab = require("./Gab");
+var _Gemini = require("./Gemini");
 var _GeminiColor = require("./GeminiColor");
 var _Genre = require("./Genre");
 var _Gettr = require("./Gettr");
@@ -2572,15 +2653,20 @@ var _MastodonJp = require("./MastodonJp");
 var _Medium = require("./Medium");
 var _Meetup = require("./Meetup");
 var _Member = require("./Member");
+var _Meta = require("./Meta");
 var _Meteor = require("./Meteor");
+var _Microsoft = require("./Microsoft");
 var _Milestone = require("./Milestone");
 var _Minds = require("./Minds");
 var _Minecart = require("./Minecart");
+var _MiniMax = require("./MiniMax");
+var _Mistral = require("./Mistral");
 var _MobileMenu = require("./MobileMenu");
 var _Monetization = require("./Monetization");
 var _Monetized = require("./Monetized");
 var _MoneyCircle = require("./MoneyCircle");
 var _MoneyFancy = require("./MoneyFancy");
+var _Moonshot = require("./Moonshot");
 var _Mountain = require("./Mountain");
 var _News = require("./News");
 var _NotePen = require("./NotePen");
@@ -2589,7 +2675,9 @@ var _Notification = require("./Notification");
 var _NotificationOff = require("./NotificationOff");
 var _NumberList = require("./NumberList");
 var _Nusameta = require("./Nusameta");
+var _Nvidia = require("./Nvidia");
 var _Ollama = require("./Ollama");
+var _OpenRouter = require("./OpenRouter");
 var _Openai = require("./Openai");
 var _Organization = require("./Organization");
 var _ParagraphAlteration = require("./ParagraphAlteration");
@@ -2620,6 +2708,7 @@ var _Question2 = require("./Question2");
 var _QuestionMarkInCircle = require("./QuestionMarkInCircle");
 var _Quill = require("./Quill");
 var _Quote = require("./Quote");
+var _Qwen = require("./Qwen");
 var _ReadNow = require("./ReadNow");
 var _ReaderMode = require("./ReaderMode");
 var _ReadingList = require("./ReadingList");
@@ -2632,6 +2721,7 @@ var _Robot = require("./Robot");
 var _Rocket = require("./Rocket");
 var _RssFeed = require("./RssFeed");
 var _Rumble = require("./Rumble");
+var _Sakana = require("./Sakana");
 var _Save = require("./Save");
 var _SceneManager = require("./SceneManager");
 var _School = require("./School");
@@ -2733,3 +2823,4 @@ var _X = require("./X");
 var _XLogo = require("./XLogo");
 var _Xai = require("./Xai");
 var _Youtube = require("./Youtube");
+var _Zai = require("./Zai");

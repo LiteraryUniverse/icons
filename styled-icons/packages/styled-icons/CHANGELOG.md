@@ -1,5 +1,14 @@
 # @literary-universe/icons
 
+## v0.14.0
+
+- Add AI lab icons: Cohere, DeepSeek, Gemini (single color), Meta, Microsoft,
+  MiniMax, Mistral, Moonshot, Nvidia, OpenRouter, Qwen, Sakana and Zai.
+- Black-only brand marks (OpenAI, Anthropic, Xai, Grok, Ollama and others)
+  follow `color`, so they stay visible on dark themes. Colored brand icons
+  keep their colors; their ids carry the icon name, so two colored icons on
+  one page no longer break each other's gradients.
+
 ## v0.13.0
 
 - Adopt 58 dashboard/navigation designs from Literary Universe PR #905 and

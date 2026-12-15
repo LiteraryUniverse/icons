@@ -65,6 +65,22 @@ The release also repairs the build path needed for this artwork:
 - SVG Storybook inherits a preview color instead of replacing `fill="none"`.
   The SVG manifest is sorted for reproducible builds.
 
+## AI brand and lab icons (0.14.0)
+
+Brand icons from the Figma library come in two kinds. Colored marks (names
+ending in `-color`, listed in `BRAND_ICONS` in `svg-icons/tools/builder/svgo.js`)
+keep their brand colors and gradients; their ids carry the icon name as a
+prefix, so their `url(#…)` references never collide. Black-only marks (`MONO_BRAND_ICONS`,
+such as OpenAI, Anthropic and xAI) paint with `currentColor` and drop their
+24×24 frame clip, so no `id` repeats on a page. They follow the text color and
+stay visible on dark themes.
+
+Thirteen AI lab icons that the Figma library lacks (Cohere, DeepSeek, a
+single-color Gemini, Meta, Microsoft, MiniMax, Mistral, Moonshot, Nvidia, OpenRouter, Qwen, Sakana, Zai)
+come from the MIT-licensed [LobeHub Icons](https://github.com/lobehub/lobe-icons)
+monochrome set. They sit centered in the 32×32 frame like the Figma brand icons.
+The logos remain trademarks of their owners.
+
 ## Build and verify
 
 Use Node 24 and pnpm 10. Run these commands **from the repository root**:
@@ -106,12 +122,12 @@ include the repository MIT license, which is also preserved by clean scripts.
 Publishing is a separate maintainer step after review:
 
 ```sh
-npm publish ./dist/literary-universe-svg-icons-0.13.0.tgz --access public
-npm publish ./dist/literary-universe-styled-icons-0.13.0.tgz --access public
+npm publish ./dist/literary-universe-svg-icons-0.14.0.tgz --access public
+npm publish ./dist/literary-universe-styled-icons-0.14.0.tgz --access public
 ```
 
 Then tag the source commit and publish release notes. Literary Universe can test
 and ship the prepared styled tarball before registry publication. Once published,
-replace its temporary `file:../vendor/...tgz` dependency with `0.13.0`, regenerate
+replace its temporary `file:../vendor/...tgz` dependency with `0.14.0`, regenerate
 its npm lockfiles, and remove the vendored artifact. No bundler or TypeScript
 aliases are needed.
