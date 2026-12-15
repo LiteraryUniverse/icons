@@ -1944,12 +1944,8 @@ packages:
   create-require@1.1.1:
     resolution: {integrity: sha512-dcKFX3jn0MpIaXjisoRvexIJVEKzaq7z2rZKxf+MSr9TkdmHmsU4m2lcLojrj/FHl8mk5VxMmYA+ftRkP/3oKQ==}
 
-  cross-spawn@7.0.3:
-    resolution: {integrity: sha512-iRDPJKUPVEND7dHPO8rkbOnPpyDygcDFtWjpeWNCgy8WP2rXcxXL8TskReQl6OrB2G7+UJrags1q15Fudc7G6w==}
-    engines: {node: '>= 8'}
-
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   css-loader@7.1.2:
@@ -4875,7 +4871,7 @@ snapshots:
     dependencies:
       '@percy/cli-command': 1.32.8(typanion@3.14.0)(typescript@5.9.3)
       '@percy/logger': 1.32.8
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       which: 2.0.2
     transitivePeerDependencies:
       - bufferutil
@@ -4975,7 +4971,7 @@ snapshots:
       '@percy/monitoring': 1.31.4(typescript@5.9.3)
       '@percy/webdriver-utils': 1.31.4(typescript@5.9.3)
       content-disposition: 0.5.4
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       extract-zip: 2.0.1
       fast-glob: 3.3.2
       micromatch: 4.0.8
@@ -5004,7 +5000,7 @@ snapshots:
       adm-zip: 0.6.1
       busboy: 1.6.0
       content-disposition: 0.5.4
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       fast-glob: 3.3.2
       fast-xml-parser: 4.5.7
       micromatch: 4.0.8
@@ -5074,7 +5070,7 @@ snapshots:
   '@percy/storybook@5.0.3(typescript@5.9.3)':
     dependencies:
       '@percy/cli-command': 1.31.4(typescript@5.9.3)
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       qs: 6.17.2
     transitivePeerDependencies:
       - bufferutil
@@ -5730,7 +5726,7 @@ snapshots:
       chalk: 4.1.2
       ci-info: 4.4.0
       clipanion: 4.0.0-rc.4(typanion@3.14.0)
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       diff: 5.2.2
       dotenv: 16.6.1
       es-toolkit: 1.52.0
@@ -5776,7 +5772,7 @@ snapshots:
       '@yarnpkg/parsers': 3.1.0
       chalk: 4.1.2
       clipanion: 4.0.0-rc.4(typanion@3.14.0)
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       fast-glob: 3.3.2
       micromatch: 4.0.8
       tslib: 2.6.2
@@ -6079,13 +6075,7 @@ snapshots:
 
   create-require@1.1.1: {}
 
-  cross-spawn@7.0.3:
-    dependencies:
-      path-key: 3.1.1
-      shebang-command: 2.0.0
-      which: 2.0.2
-
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -6458,7 +6448,7 @@ snapshots:
 
   foreground-child@3.1.1:
     dependencies:
-      cross-spawn: 7.0.3
+      cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
   fork-ts-checker-webpack-plugin@9.1.0(typescript@5.9.3)(webpack@5.110.3(postcss@8.5.14)):
@@ -7733,7 +7723,7 @@ snapshots:
 
   spawndamnit@3.0.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
   sprintf-js@1.0.3: {}
