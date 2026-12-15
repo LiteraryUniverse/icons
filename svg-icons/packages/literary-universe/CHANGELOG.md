@@ -2,6 +2,12 @@
 
 ## v0.14.0
 
+- Redraw 209 icons as outline shapes (solid shapes for the `-filled` ones),
+  fitted in a roughly 24×24 area centered in the 32×32 frame (#33). Add
+  thumbs-up, thumbs-up-filled, thumbs-down-filled and star-rating-75.
+  Settings is now 32×32 instead of 33×32.
+- Add 24 brand icons from the Figma library (#28), such as anthropic,
+  claude-color, openai, gemini-color, grok, perplexity-color and cursor.
 - Add 13 monochrome AI lab icons from LobeHub Icons (MIT): cohere, deep-seek,
   gemini, meta, microsoft, mini-max, mistral, moonshot, nvidia, open-router, qwen, sakana
   and zai, centered in the 32×32 frame like the Figma brand icons.

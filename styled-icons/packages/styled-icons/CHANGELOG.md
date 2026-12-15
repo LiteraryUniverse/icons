@@ -2,6 +2,12 @@
 
 ## v0.14.0
 
+- 209 icons have new outline artwork (solid for the `Filled` ones), all at
+  about the same size in the 32×32 frame. New: ThumbsUp, ThumbsUpFilled,
+  ThumbsDownFilled and StarRating75. Settings is now 32×32. Export names are
+  unchanged.
+- Add 24 brand icons, such as Anthropic, ClaudeColor, Openai, GeminiColor,
+  Grok, PerplexityColor and Cursor.
 - Add AI lab icons: Cohere, DeepSeek, Gemini (single color), Meta, Microsoft,
   MiniMax, Mistral, Moonshot, Nvidia, OpenRouter, Qwen, Sakana and Zai.
 - Black-only brand marks (OpenAI, Anthropic, Xai, Grok, Ollama and others)
