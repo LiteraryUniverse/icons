@@ -4339,8 +4339,10 @@ snapshots:
     dependencies:
       '@percy/cli-command': 1.33.2(typescript@5.9.3)
     transitivePeerDependencies:
+      - bufferutil
       - supports-color
       - typescript
+      - utf-8-validate
 
   '@percy/cli-command@1.33.2(typescript@5.9.3)':
     dependencies:
@@ -4360,8 +4362,10 @@ snapshots:
     dependencies:
       '@percy/cli-command': 1.33.2(typescript@5.9.3)
     transitivePeerDependencies:
+      - bufferutil
       - supports-color
       - typescript
+      - utf-8-validate
 
   '@percy/cli-doctor@1.33.2(typescript@5.9.3)':
     dependencies:
@@ -4404,8 +4408,10 @@ snapshots:
       '@percy/cli-command': 1.33.2(typescript@5.9.3)
       yaml: 2.9.1
     transitivePeerDependencies:
+      - bufferutil
       - supports-color
       - typescript
+      - utf-8-validate
 
   '@percy/cli-upload@1.33.2(typescript@5.9.3)':
     dependencies:
@@ -4413,8 +4419,10 @@ snapshots:
       fast-glob: 3.3.3
       probe-image-size: 7.5.0
     transitivePeerDependencies:
+      - bufferutil
       - supports-color
       - typescript
+      - utf-8-validate
 
   '@percy/cli@1.33.2(typescript@5.9.3)':
     dependencies:
@@ -4516,8 +4524,10 @@ snapshots:
       cross-spawn: 7.1.2
       qs: 6.17.2
     transitivePeerDependencies:
+      - bufferutil
       - supports-color
       - typescript
+      - utf-8-validate
 
   '@percy/webdriver-utils@1.33.2(typescript@5.9.3)':
     dependencies:
